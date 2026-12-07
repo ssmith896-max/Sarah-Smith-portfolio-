@@ -51,3 +51,8 @@
 }
 @media(max-width:400px){.editorial-home .identity{grid-template-columns:1fr}.editorial-home .portrait{width:105px}}
 @media(prefers-reduced-motion:no-preference){.lead-photo img,.broadcast-image img{transition:filter .25s ease}.lead-photo:hover img,.broadcast-image:hover img{filter:brightness(.92)}}
+
+/* Preserve campus photograph proportions and limit enlargement. */
+.editorial-home .lead-photo{background:transparent;max-width:640px;margin-left:auto;margin-right:auto}
+.editorial-home .lead-photo img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain}
+.reader figure:has(img[src*="for%20da%20port"]){max-width:640px;margin-left:auto!important;margin-right:auto!important}
